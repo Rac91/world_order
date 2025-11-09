@@ -1,0 +1,6 @@
+| Action               | Command                                             |
+| -------------------- | --------------------------------------------------- |
+| Start the app        | `docker compose up`                                 |
+| See QR code again    | `docker compose run --rm expo npx expo start --lan` |
+| Rebuild cleanly      | `docker compose build --no-cache`                   |
+| Force bundle refresh | `docker compose run --rm expo npx expo start -c`    |

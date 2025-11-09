@@ -1,0 +1,27 @@
+# Expo / React Native
+node_modules/
+.expo/
+.expo-shared/
+
+# Metro bundler
+.expo/web-build/
+.expo/build/
+.expo/packager-info.json
+.expo/settings.json
+
+# Build outputs
+build/
+dist/
+ios/build/
+android/app/build/
+
+# Mac files
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.*
